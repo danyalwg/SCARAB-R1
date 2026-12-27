@@ -1,6 +1,6 @@
-# SCARAB 300
+# SCARAB R1
 
-### R1 CoreXY Mechanical 3D Printer Platform
+The original SCARAB 300 CoreXY printer. Use the R1 manual, drawings and parts together. [SCARAB V2](https://github.com/danyalwg/SCARAB-V2) is a separate machine with its own assembly guide.
 
 ![SCARAB mechanical assembly](assets/screenshots/printer.png)
 
@@ -44,7 +44,7 @@ SCARAB provides the structure, motion system, moving bed and direct-drive toolhe
 1. Download the repository with **Code → Download ZIP**, or clone it.
 
    ```bash
-   git clone https://github.com/danyalwg/Scarab.git
+   git clone https://github.com/danyalwg/SCARAB-R1.git
    ```
 
 2. Read [the assembly manual](docs/SCARAB_300_R1_Assembly.pdf), starting with its fit checks.
@@ -136,7 +136,7 @@ All dimensions are in millimetres. Print each supplied STL once. Separate left/r
 ## Folder Structure
 
 ```text
-Scarab/
+SCARAB-R1/
 |-- README.md
 |-- .gitignore
 |-- .gitattributes
